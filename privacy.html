@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Immich Backup</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.65;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    header { border-bottom: 1px solid #d0d7de; padding-bottom: 16px; margin-bottom: 28px; }
+    h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    .meta { color: #57606a; margin: 0; font-size: 0.92rem; }
+    section { margin-bottom: 24px; }
+    footer {
+      border-top: 1px solid #d0d7de;
+      margin-top: 36px;
+      padding-top: 16px;
+      font-size: 0.92rem;
+      color: #57606a;
+    }
+    a { color: #0969da; }
+    code { padding: 2px 6px; border-radius: 4px; background: rgba(127,127,127,0.14); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy / 개인정보처리방침</h1>
+    <p class="meta">Application: Immich Backup · Last updated: 2026-12-12</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Purpose and Scope / 수집 및 이용 목적</h2>
+      <p>
+        <strong>Immich Backup</strong> is a personal, single-user utility that connects a self-hosted
+        Immich backup workflow (via <code>rclone</code>) to the owner's own Google Drive account.
+        It is not offered as a commercial or public multi-user service.
+      </p>
+      <p>
+        본 앱(<strong>Immich Backup</strong>)은 소유자 개인이 자체 호스팅 중인 Immich 사진·동영상 및
+        데이터베이스 백업 파일을 본인 Google Drive에 보관하기 위한 단일 사용자용 도구이며,
+        상업적 서비스나 다수 사용자를 대상으로 운영하지 않습니다.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Google API Data Accessed / 접근하는 Google 데이터 범위</h2>
+      <ul>
+        <li>
+          Requested OAuth 2.0 scope: <code>https://www.googleapis.com/auth/drive.file</code>
+        </li>
+        <li>
+          Access is strictly limited to backup files and folders created or opened by this application
+          in the authorized user's Google Drive. The application does not read, list, or modify
+          unrelated files in the user's Google Drive.
+        </li>
+        <li>
+          요청 권한은 <code>drive.file</code>로 제한되며, 본 앱이 직접 생성한 백업 폴더 및 파일의
+          업로드·무결성 확인(읽기) 외에 사용자의 다른 Google Drive 파일에는 접근하지 않습니다.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Data Usage, Storage, and Sharing / 데이터 보관·활용·제3자 제공</h2>
+      <ul>
+        <li><strong>Usage:</strong> Google Drive API access is used solely to upload and verify the owner's personal Immich backups.</li>
+        <li><strong>Storage:</strong> OAuth tokens are stored locally on the owner's private backup host with restricted file permissions (<code>0600</code>). Backup files are stored directly in the owner's Google Drive.</li>
+        <li><strong>No Sharing or Sale:</strong> No Google user data is transferred to external third-party servers, sold, shared, used for advertising, or used to train AI/ML models.</li>
+        <li><strong>제3자 제공 없음:</strong> 백업 파일과 인증 토큰은 제3자에게 판매·공유·전송되지 않으며, 광고나 AI 학습 목적으로 사용되지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Google API Services User Data Policy Compliance / Google 정책 준수</h2>
+      <p>
+        Immich Backup's use and transfer of information received from Google APIs adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">
+          Google API Services User Data Policy
+        </a>, including the Limited Use requirements.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Data Retention and Revocation / 데이터 삭제 및 권한 철회</h2>
+      <p>
+        The user can delete backup files directly in Google Drive at any time and revoke this application's
+        OAuth access at any time from
+        <a href="https://myaccount.google.com/connections">Google Account Third-Party Connections</a>.
+        Revoking access immediately stops the application from accessing Google Drive.
+      </p>
+      <p>
+        사용자는 언제든지 Google Drive에서 백업 파일을 직접 삭제하거나,
+        Google 계정 보안 설정에서 본 앱의 접근 권한을 즉시 철회할 수 있습니다.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Contact / 문의</h2>
+      <p>
+        Maintainer: <a href="https://github.com/kyounghoon-ai">https://github.com/kyounghoon-ai</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://kyounghoon-ai.github.io/immich-backup-info/">← Back to Immich Backup Home</a>
+    </p>
+  </footer>
+</body>
+</html>
